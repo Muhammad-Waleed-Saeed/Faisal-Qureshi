@@ -25,7 +25,6 @@ An editorial web platform and interactive mindmap interface built for **Faisal Q
 
 - **Frontend Framework:** React (Vite)
 - **Styling & UI:** Tailwind CSS, Ant Design (`antd`), Font Awesome
-- **Animations & Interactivity:** Framer Motion / GSAP / AOS
 - **Deployment & Hosting:** Firebase Hosting (`faisal--qureshi.web.app`)
 
 ---
@@ -48,52 +47,72 @@ Faisal-Qureshi/
 ├── index.html              # HTML entry template
 ├── package.json            # Dependencies and build scripts
 └── vite.config.js          # Vite bundler configuration
+```
 
-Getting Started
-Prerequisites
-Node.js (v18 or higher recommended)
+---
 
-npm or yarn
+## Getting Started
 
-Firebase CLI (optional, for deployment)
+### Prerequisites
 
-Installation
-Clone the repository:
+- **Node.js** (v18 or higher recommended)
+- **npm** or **yarn**
+- **Firebase CLI** (optional, for deployment)
 
-Bash
-git clone [https://github.com/Muhammad-Waleed-Saeed/Faisal-Qureshi.git](https://github.com/Muhammad-Waleed-Saeed/Faisal-Qureshi.git)
-cd Faisal-Qureshi
-Install dependencies:
+### Installation
 
-Bash
-npm install
-Start the development server:
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Muhammad-Waleed-Saeed/Faisal-Qureshi.git](https://github.com/Muhammad-Waleed-Saeed/Faisal-Qureshi.git)
+   cd Faisal-Qureshi
+   ```
 
-Bash
-npm run dev
-Open http://localhost:5173 in your browser to view the application.
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-Build & Deployment
-Production Build
-Generate an optimized production bundle in the dist/ directory:
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:5173](http://localhost:5173) in your browser to view the application.
 
-Bash
+---
+
+## Build & Deployment
+
+### Production Build
+
+Generate an optimized production bundle in the `dist/` directory:
+
+```bash
 npm run build
-Deploy to Firebase Hosting
-Log in to Firebase:
+```
 
-Bash
-firebase login
-Deploy the build output:
+### Deploy to Firebase Hosting
 
-Bash
-firebase deploy --only hosting
-Developer & Agency
-Designed and developed by Muhammad Waleed at MW Creations.
+1. Log in to Firebase:
+   ```bash
+   firebase login
+   ```
 
-GitHub: @Muhammad-Waleed-Saeed
+2. Deploy the build output:
+   ```bash
+   firebase deploy --only hosting
+   ```
 
-Agency Contact: mwcreations.dev@gmail.com
+---
 
-License
-This project is proprietary and created exclusively for Faisal Qureshi. All rights reserved.
+## Developer & Agency
+
+Designed and developed by **Muhammad Waleed** at **MW Creations**.
+
+- **GitHub:** [@Muhammad-Waleed-Saeed](https://github.com/Muhammad-Waleed-Saeed)
+- **Agency Contact:** mwcreations.dev@gmail.com
+
+---
+
+## License
+
+This project is proprietary and created exclusively for **Faisal Qureshi**. All rights reserved.
