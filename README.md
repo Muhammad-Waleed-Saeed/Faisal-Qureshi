@@ -1,17 +1,99 @@
-# React + Vite
+# Faisal Qureshi — Editorial Website & Interactive Mindmap
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Firebase_Hosting-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://faisal--qureshi.web.app/)
+[![React](https://img.shields.io/badge/React-Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![Maintained by MW Creations](https://img.shields.io/badge/Developed_by-MW_Creations-10B981?style=for-the-badge)](https://github.com/Muhammad-Waleed-Saeed)
 
-Currently, two official plugins are available:
+An editorial web platform and interactive mindmap interface built for **Faisal Qureshi**, designed to showcase ideas, visual storytelling, and structured knowledge mapping through a responsive, high-performance user interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Live Application:** [https://faisal--qureshi.web.app/](https://faisal--qureshi.web.app/)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+- **Editorial Reading Experience:** Clean typography, structured content hierarchy, and distraction-free article/profile layouts.
+- **Interactive Mindmap Interface:** Dynamic visual node exploration allowing visitors to navigate connected concepts, ideas, and topics intuitively.
+- **Responsive Design:** Fully adapted across desktop, tablet, and mobile viewports.
+- **Fast Client-Side Navigation:** Single-page application (SPA) architecture powered by React and Vite for instant transitions.
+- **Firebase Hosting:** Deployed on Google Firebase with global CDN caching and SSL.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-"# Faisal-Qureshi" 
+---
+
+## Tech Stack
+
+- **Frontend Framework:** React (Vite)
+- **Styling & UI:** Tailwind CSS, Ant Design (`antd`), Font Awesome
+- **Animations & Interactivity:** Framer Motion / GSAP / AOS
+- **Deployment & Hosting:** Firebase Hosting (`faisal--qureshi.web.app`)
+
+---
+
+## Project Structure
+
+```text
+Faisal-Qureshi/
+├── public/                 # Static assets, favicons, and metadata
+├── src/
+│   ├── assets/             # Images, icons, and media files
+│   ├── components/         # Reusable UI components (Navbar, Footer, Mindmap nodes, Cards)
+│   ├── data/               # Structured content and mindmap node datasets
+│   ├── pages/              # Main route views (Home, Editorial, Mindmap, Contact)
+│   ├── styles/             # Global styles and Tailwind theme configuration
+│   ├── App.jsx             # Root application component and routing
+│   └── main.jsx            # Application entry point
+├── .firebaserc             # Firebase project configuration
+├── firebase.json           # Firebase hosting and rewrite rules
+├── index.html              # HTML entry template
+├── package.json            # Dependencies and build scripts
+└── vite.config.js          # Vite bundler configuration
+
+Getting Started
+Prerequisites
+Node.js (v18 or higher recommended)
+
+npm or yarn
+
+Firebase CLI (optional, for deployment)
+
+Installation
+Clone the repository:
+
+Bash
+git clone [https://github.com/Muhammad-Waleed-Saeed/Faisal-Qureshi.git](https://github.com/Muhammad-Waleed-Saeed/Faisal-Qureshi.git)
+cd Faisal-Qureshi
+Install dependencies:
+
+Bash
+npm install
+Start the development server:
+
+Bash
+npm run dev
+Open http://localhost:5173 in your browser to view the application.
+
+Build & Deployment
+Production Build
+Generate an optimized production bundle in the dist/ directory:
+
+Bash
+npm run build
+Deploy to Firebase Hosting
+Log in to Firebase:
+
+Bash
+firebase login
+Deploy the build output:
+
+Bash
+firebase deploy --only hosting
+Developer & Agency
+Designed and developed by Muhammad Waleed at MW Creations.
+
+GitHub: @Muhammad-Waleed-Saeed
+
+Agency Contact: mwcreations.dev@gmail.com
+
+License
+This project is proprietary and created exclusively for Faisal Qureshi. All rights reserved.
